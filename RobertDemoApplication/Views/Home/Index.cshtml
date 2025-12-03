@@ -1,0 +1,50 @@
+﻿@{
+    ViewData["Title"] = "Robert DevOps Page";
+}
+
+@model List<Upskills>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-headerHome-text">
+                    <i class="bi bi-boxes"></i>
+                    <span>Upskill List</span>
+                </div>
+
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-12 mt-1" style="overflow:auto" id="task-header">
+                            <table class="table table-hover" id="taskTable">
+                                <thead>
+                                    <tr class="headertextTasksetup">
+                                        <th style="width: 35px;">No.</th>
+                                        <th>Participant Name</th>
+                                        <th>Training Title</th>
+                                        <th>Update Date</th>
+                                        <th>Progress</th>
+                                        <th>Status</th>                                   
+                                    </tr>
+                                </thead>
+                                <tbody class="bodytextTasksetup">
+                                    @foreach (var item in Model)
+                                    {
+                                        <tr>
+                                            <td>@item.Id</td>
+                                            <td>@item.ParticipantName</td>
+                                            <td>@item.TrainingTitle</td>
+                                            <td>@item.UpdateDate</td>
+                                            <td>@item.Progress</td>
+                                            <td>@item.Status</td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

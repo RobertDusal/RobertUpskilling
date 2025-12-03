@@ -1,0 +1,97 @@
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    padding-top: 80px;
+    margin-bottom: 60px;
+    background-color: whitesmoke;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+/* Navbar background black */
+.navbar-custom, .navbar-footer {
+    background-color: #000 !important;
+}
+
+/* Brand color */
+.navbar-custom .navbar-brand, .footer-text {
+    color: #15cdfc !important;
+    font-weight: bold;
+}
+
+/* Links color white bold */
+.navbar-custom .nav-link {
+    color: #15cdfc !important;
+    font-weight: bold;
+}
+
+/* Dropdown menu background and hover effect */
+.navbar-custom .dropdown-menu {
+    background-color: #000; 
+}
+
+.navbar-custom, .dropdown-item {
+    color: #15cdfc;
+    font-weight: bold;
+}
+
+.dropdown-item {
+    color: #15cdfc;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.navbar-custom .dropdown-item:hover {
+    background-color: #15cdfc;
+    color: #000;
+}
+
+/* White toggler icon */
+.navbar-custom .navbar-toggler {
+    border-color: #fff;
+}
+
+.navbar-custom .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255,1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Header */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Body Home Header Page */
+.card-headerHome-text {
+    text-align: left; 
+    padding: 5px 0; 
+    padding-left: 19px; 
+    font-size: 16px;
+    font-weight: bold;
+    background: #000 !important;
+    color: #fff !important;
+}
+
+/* Media Queries for Responsive */
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .toast {
+        max-width: 90vw;
+    }
+}
